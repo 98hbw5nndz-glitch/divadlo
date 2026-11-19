@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>@yield('title') | Imaginární divadlo</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header>
+        <a href="/" class="logo">Imaginární divadlo</a>
+        <nav>
+            <a href="/">Úvod</a>
+            <a href="/predstaveni">Představení</a>
+            <a href="/herci">Herci</a>
+            <a href="/kontakt">Kontakt</a>
+        </nav>
+    </header>
+
+    <main>
+        @yield('content')
+    </main>
+
+    <footer>
+        <p>Imaginární divadlo, školní projekt 2026.</p>
+    </footer>
+</body>
+</html>
