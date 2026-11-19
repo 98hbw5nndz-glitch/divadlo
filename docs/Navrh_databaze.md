@@ -1,19 +1,28 @@
 # Návrh databáze
 
-# Tabulka herci
-Actors table
-1. Identifikátor - id. Typ: integer
-2. Jméno - name. Typ: string
-3. Popis - description. Typ: text
+## Tabulka herci: actors
+1. id, integer
+2. name, string
+3. description, text, nullable
 
-# Tabulka představení
-Performances table
-1. Název - name - Typ: string
-2. Popis - description - Typ: text
-3. Datum - date - Typ: date. Nulovatelné (nullable) pole. Mělo by mít představení list/pole datumů kdy je, a nebo by měl mít program vlastní tabulku? Podle čeho to určit a rozhodnout.
+## Tabulka představení: performances
+1. id, integer
+2. name, string
+3. description, text
 
-# Propojovací tabulka herci v představení
-actor_performance
-1. ID herce - Typ: foreign key
-2. ID představení - Typ: foreign key
-3. Role - role - Typ: string
+## Vazební tabulka: actor_performance
+1. actor_id, integer, cizí klíč na actors
+2. performance_id, integer, cizí klíč na performances
+3. role, string
+
+## Termíny: showings
+1. id, integer
+2. performance_id, integer, cizí klíč na performances
+3. starts_at, dateTime
+
+## Objednávky: orders
+1. id, integer
+2. showing_id, integer, cizí klíč na showings
+3. name, string
+4. email, string
+5. tickets, integer
