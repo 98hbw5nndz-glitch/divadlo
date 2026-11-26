@@ -11,7 +11,6 @@
         <a href="/" class="logo">Imaginární divadlo</a>
         <nav>
             <a href="/">Úvod</a>
-            <a href="/predstaveni">Představení</a>
             <a href="/herci">Herci</a>
             <a href="/kontakt">Kontakt</a>
         </nav>
