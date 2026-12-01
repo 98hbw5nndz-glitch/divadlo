@@ -10,7 +10,8 @@
     <header>
         <a href="/" class="logo">Imaginární divadlo</a>
         <nav>
-            <a href="/">Úvod</a>
+            <a href="/">Domů</a>
+            <a href="/o-divadle">O divadle</a>
             <a href="/herci">Herci</a>
             <a href="/kontakt">Kontakt</a>
         </nav>

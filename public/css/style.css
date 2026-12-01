@@ -86,3 +86,9 @@ footer {
 footer a {
     color: #888888;
 }
+
+/* mapa na stránce O divadle */
+main iframe {
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+}
