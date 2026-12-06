@@ -74,6 +74,64 @@ main li {
     border-bottom: 1px solid #eeeeee;
 }
 
+/* odkazy s class="button" a tlačítko formuláře */
+.button,
+form button {
+    display: inline-block;
+    padding: 6px 16px;
+    border: none;
+    border-radius: 20px;
+    background-color: #e75480;
+    color: #ffffff;
+    font-size: 15px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+main li .button {
+    margin-left: 8px;
+}
+
+.button:hover,
+form button:hover {
+    background-color: #c2185b;
+}
+
+form {
+    max-width: 400px;
+}
+
+form label {
+    display: block;
+    margin-top: 14px;
+    font-weight: bold;
+}
+
+form input {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+form button {
+    margin-top: 20px;
+}
+
+.error {
+    margin: 4px 0;
+    color: #c0392b;
+}
+
+.message {
+    padding: 12px 16px;
+    border-left: 4px solid #e75480;
+    background-color: #fde4ec;
+}
+
 footer {
     margin-top: 40px;
     padding: 24px;
