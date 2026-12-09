@@ -150,3 +150,37 @@ main iframe {
     border: 1px solid #dddddd;
     border-radius: 8px;
 }
+
+main img {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+/* náhled */
+main li img {
+    width: 80px;
+    margin-right: 12px;
+    vertical-align: middle;
+}
+
+.poster {
+    width: 300px;
+}
+
+.actors {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.actors li {
+    width: 140px;
+    border-bottom: none;
+    text-align: center;
+}
+
+.actors img {
+    display: block;
+    width: 100px;
+    margin: 0 auto 8px;
+}

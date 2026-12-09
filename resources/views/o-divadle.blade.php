@@ -4,6 +4,7 @@
 
 @section('content')
     <h1>O divadle</h1>
+    <img src="/images/divadlo.jpg" alt="Budova divadla">
     <p>Imaginární divadlo bylo založeno v roce 2006. Hrajeme klasiku i současné hry na Velké a Malé scéně.</p>
 
     <h2>Kde nás najdete</h2>
