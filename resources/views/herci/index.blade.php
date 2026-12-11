@@ -3,11 +3,17 @@
 @section('title', 'Herci')
 
 @section('content')
-    <h1>Herci</h1>
+    <h1>Tým herců</h1>
+    <p>Seznamte se s lidmi, kteří tvoří naše představení.</p>
 
-    <ul class="list">
-        <li>Tereza Malá</li>
-        <li>Ondřej Kolář</li>
-        <li>Jiří Hořejší</li>
+    <ul class="actors">
+        @foreach ($actors as $actor)
+            <li>
+                <a href="/herci/{{ $actor->id }}">
+                    <img src="/images/herec.svg" alt="">
+                    {{ $actor->name }}
+                </a>
+            </li>
+        @endforeach
     </ul>
 @endsection

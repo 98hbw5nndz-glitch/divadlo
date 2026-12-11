@@ -17,7 +17,7 @@
     <h2>Hrají</h2>
     <ul>
         @foreach ($performance->actors as $actor)
-            <li>{{ $actor->pivot->role }}: {{ $actor->name }}</li>
+            <li>{{ $actor->pivot->role }}: <a href="/herci/{{ $actor->id }}">{{ $actor->name }}</a></li>
         @endforeach
     </ul>
 

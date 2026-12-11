@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\ActorController;
 use App\Http\Controllers\PerformanceController;
 use Illuminate\Support\Facades\Route;
 
@@ -18,6 +19,5 @@ Route::get('/o-divadle', function () {
 Route::get('/predstaveni', [PerformanceController::class, 'index']);
 Route::get('/predstaveni/{performance}', [PerformanceController::class, 'show']);
 
-Route::get('/herci', function () {
-    return view('herci.index');
-});
+Route::get('/herci', [ActorController::class, 'index']);
+Route::get('/herci/{actor}', [ActorController::class, 'show']);
