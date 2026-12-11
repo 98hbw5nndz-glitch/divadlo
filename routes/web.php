@@ -2,10 +2,15 @@
 
 use App\Http\Controllers\ActorController;
 use App\Http\Controllers\PerformanceController;
+use App\Http\Controllers\ShowingController;
+use App\Models\Showing;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
-    return view('welcome');
+    // tři nejbližší termíny představení
+    $showings = Showing::where('starts_at', '>=', now())->orderBy('starts_at')->take(3)->get();
+
+    return view('welcome', ['showings' => $showings]);
 });
 
 Route::get('/kontakt', function () {
@@ -15,6 +20,8 @@ Route::get('/kontakt', function () {
 Route::get('/o-divadle', function () {
     return view('o-divadle');
 });
+
+Route::get('/program', [ShowingController::class, 'index']);
 
 Route::get('/predstaveni', [PerformanceController::class, 'index']);
 Route::get('/predstaveni/{performance}', [PerformanceController::class, 'show']);
