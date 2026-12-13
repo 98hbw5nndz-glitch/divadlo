@@ -15,27 +15,55 @@ Použité technologie:
 - Laravel
 - CSS
 
-## Spuštění
+## Instalace
+
+Tyto příkazy spusťte jednou po stažení projektu, přímo v jeho složce.
+
+Nainstaluje PHP knihovny potřebné pro projekt:
 
 ```sh
 composer install
-cp .env.example .env
+```
+
+Vytvoří místní konfiguraci podle vzoru:
+
+```sh
+cp .env.example .env 
+```
+
+Vytvoří náhodný tajný klíč a uloží ho do `.env`:
+
+```sh
 php artisan key:generate
+```
+
+Laravel jím šifruje například obsah cookies.
+
+Vytvoří tabulky a naplní je testovacími daty:
+
+```sh
 php artisan migrate --seed
+```
+
+## Spuštění
+
+Spuštění serveru pro vývoj:
+
+```sh
 php artisan serve
 ```
 
-Webová stránka je pak k dispozici na adrese http://localhost:8000
+Web otevřete na [http://localhost:8000](http://localhost:8000).
 
 ## Další příkazy
 
-Znovu vytvořit databázi a naplní ji testovacími daty
+Tento příkaz smaže všechny tabulky včetně uložených objednávek, vytvoří je znovu a načte testovací data:
 
 ```sh
 php artisan migrate:fresh --seed
 ```
 
-Formátování
+Formátování PHP kódu:
 
 ```sh
 php vendor/bin/pint
