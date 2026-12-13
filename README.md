@@ -41,12 +41,10 @@ Formátování
 php vendor/bin/pint
 ```
 
-## Zdroje obrázků
+## Zdroje
 
-Obrázky jsou pro web oříznuté a zmenšené.
-
-- `romeo-a-julie.jpg`: Ford Madox Brown, obraz *Romeo a Julie*, volné dílo, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Romeo_and_juliet_brown.jpg)
-- `lakomec.jpg`: Petr Chodura, fotografie z inscenace *Lakomec*, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lakomec-49.jpg)
-- `rur.jpg`: Charles Verschuuren, plakát Federal Theatre Project k *R.U.R.* (1936–1939), bez známých omezení, [Library of Congress](https://www.loc.gov/pictures/item/96524672/)
+- `romeo-a-julie.jpg`: Ford Madox Brown, obraz Romeo a Julie, volné dílo, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Romeo_and_juliet_brown.jpg)
+- `lakomec.jpg`: Petr Chodura, fotografie z inscenace Lakomec, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lakomec-49.jpg)
+- `rur.jpg`: Charles Verschuuren, plakát R.U.R. (1936–1939), bez známých omezení, [Library of Congress](https://www.loc.gov/pictures/item/96524672/)
 - `divadlo.jpg`: Diego Delso, Národní divadlo v Praze, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Teatro_Nacional,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_212.jpg)
-- `herec.svg`: vlastní
+- `herec.svg`: můj vlastní
