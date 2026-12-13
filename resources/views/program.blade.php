@@ -12,6 +12,7 @@
                 {{ $showing->starts_at->format('j. n. Y, H:i') }}
                 <a href="/predstaveni/{{ $showing->performance_id }}">{{ $showing->performance->name }}</a>,
                 {{ $showing->stage }}
+                <a href="/objednavka/{{ $showing->id }}" class="button">Objednat</a>
             </li>
         @endforeach
     </ul>
