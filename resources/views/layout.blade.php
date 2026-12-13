@@ -28,6 +28,7 @@
 
     <footer>
         <p>Imaginární divadlo, školní projekt 2026.</p>
+        <a href="/objednavky">Přijaté objednávky</a>
     </footer>
 </body>
 </html>

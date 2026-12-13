@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\Order;
 use App\Models\Showing;
 use Illuminate\Http\Request;
 
@@ -23,11 +24,18 @@ class OrderController extends Controller
             'name.required' => 'Vyplňte jméno.',
             'email.required' => 'Vyplňte e-mail.',
             'email.email' => 'E-mail nemá správný tvar.',
-            'tickets' => 'Počet vstupenek musí být číslo od 1 do 10.',
+            'tickets' => 'Počet vstupenek musí být v počtu od 1 do 10.',
         ]);
 
         $showing->orders()->create($data);
 
         return redirect('/program')->with('message', 'Objednávka byla přijata.');
+    }
+
+    public function index()
+    {
+        $orders = Order::all();
+
+        return view('objednavky', ['orders' => $orders]);
     }
 }

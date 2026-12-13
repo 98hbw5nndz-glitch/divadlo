@@ -25,6 +25,7 @@ Route::get('/o-divadle', function () {
 Route::get('/program', [ShowingController::class, 'index']);
 Route::get('/objednavka/{showing}', [OrderController::class, 'create']);
 Route::post('/objednavka/{showing}', [OrderController::class, 'store']);
+Route::get('/objednavky', [OrderController::class, 'index']);
 
 Route::get('/predstaveni', [PerformanceController::class, 'index']);
 Route::get('/predstaveni/{performance}', [PerformanceController::class, 'show']);
