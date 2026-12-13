@@ -27,6 +27,20 @@ php artisan serve
 
 Webová stránka je pak k dispozici na adrese http://localhost:8000
 
+## Další příkazy
+
+Znovu vytvořit databázi a naplní ji testovacími daty
+
+```sh
+php artisan migrate:fresh --seed
+```
+
+Formátování
+
+```sh
+php vendor/bin/pint
+```
+
 ## Zdroje obrázků
 
 Obrázky jsou pro web oříznuté a zmenšené.
